@@ -1,1 +1,1 @@
-# this is reademe. md file which is i m adding from vs code 
+# this is readme. md file which is i m adding from vs code 
